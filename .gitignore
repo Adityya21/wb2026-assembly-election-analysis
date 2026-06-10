@@ -39,3 +39,5 @@ data/outputs/maps/.cache/
 # Editor / OS junk
 *.swp
 *~
+
+.vercel
