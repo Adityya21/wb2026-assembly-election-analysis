@@ -14,7 +14,7 @@
 ---
 
 **Author:** Aditya Yashovardhan  
-**Live Dashboard:** [bengal-2026-analytics.github.io](https://Adityya21.github.io/wb-election-2026) · **Carousel PDF:** [`bengal_2026_analysis.pdf`](data/outputs/linkedin_carousel/bengal_2026_analysis.pdf) · **Master Dataset:** [`data/processed/master.csv`](data/processed/master.csv)
+**Live Dashboard:** [https://wb2026-election-analytics.vercel.app](https://Adityya21.github.io/wb-election-2026) · **Carousel PDF:** [`bengal_2026_analysis.pdf`](data/outputs/linkedin_carousel/bengal_2026_analysis.pdf) · **Master Dataset:** [`data/processed/master.csv`](data/processed/master.csv)
 
 ---
 
