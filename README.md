@@ -353,6 +353,10 @@ wb-election-2026/
 **Code** is released under the [MIT License](LICENSE).  
 **Data** is governed by the licenses of the underlying sources: Datameet (CC-BY 4.0), Wikipedia (CC-BY-SA 4.0), ECI public-record tabulations, and Census of India public releases.
 
+## This project was developed with assistance from:
+- Claude (Anthropic)
+- Antigravity AI
+
 ---
 
 <p align="center">
